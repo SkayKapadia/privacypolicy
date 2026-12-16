@@ -10,6 +10,7 @@ Public privacy policy pages for my apps and games, served by GitHub Pages.
 | Pladders: Snakes & Maths | <https://skaykapadia.github.io/privacypolicy/pladders.html> |
 | Cadence | <https://skaykapadia.github.io/privacypolicy/cadence.html> |
 | InkWright | <https://skaykapadia.github.io/privacypolicy/inkwright.html> |
+| Kathaquill | <https://skaykapadia.github.io/privacypolicy/kathaquill.html> |
 
 ## Adding a new app or game
 

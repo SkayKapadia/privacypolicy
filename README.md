@@ -9,6 +9,7 @@ Public privacy policy pages for my apps and games, served by GitHub Pages.
 | Fruit Rush: Healthy Catch | <https://skaykapadia.github.io/privacypolicy/fruitrush.html> |
 | Pladders: Snakes & Maths | <https://skaykapadia.github.io/privacypolicy/pladders.html> |
 | Cadence | <https://skaykapadia.github.io/privacypolicy/cadence.html> |
+| InkWright | <https://skaykapadia.github.io/privacypolicy/inkwright.html> |
 
 ## Adding a new app or game
 
